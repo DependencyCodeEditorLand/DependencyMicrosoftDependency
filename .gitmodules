@@ -2,8 +2,10 @@
 	path = Editor
 	url = ssh://git@github.com/DependencyCodeEditorLand/Editor.git
 	ignore = all
+	branch = Current
 
 [submodule "AgentHostProtocol"]
 	path = AgentHostProtocol
 	url = ssh://git@github.com/DependencyCodeEditorLand/AgentHostProtocol.git
 	ignore = all
+	branch = Current
